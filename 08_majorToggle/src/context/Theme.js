@@ -8,6 +8,6 @@ export const themeContext = createContext({
 
 export const ThemeProvider = themeContext.Provider
 
-export default function usetheme(){
-    return useContext
+export default function useTheme(){
+    return useContext(themeContext)
 }

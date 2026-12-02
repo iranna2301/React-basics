@@ -1,8 +1,8 @@
 
-import usetheme from '../context/Theme';
+import useTheme from '../context/Theme';
 
 function ThemeBtn() {
-    const {themeMode, lightMode, darkMode} = usetheme()
+    const {themeMode, lightMode, darkMode} = useTheme()
 
     const onChangeBtn = (e) => {
         const darkModeStatus = e.currentTarget.checked
